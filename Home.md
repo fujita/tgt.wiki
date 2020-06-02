@@ -1,0 +1,1 @@
+使用tgtadm --initiator-name添加的启动器名称为何在客户端获取不到target的信息，如果使用--initiator-address添加ALL或者IP地址是可以被访问到的
